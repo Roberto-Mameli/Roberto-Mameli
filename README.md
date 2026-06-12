@@ -31,8 +31,8 @@ All software I release is published under the [Apache License v2.0](https://www.
 [![Email](https://img.shields.io/badge/Email-roberto.mameli%40outlook.it-0078d4?style=flat&logo=microsoft-outlook)](mailto:roberto.mameli@outlook.it)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-roberto--mameli-0077b5?style=flat&logo=linkedin)](https://www.linkedin.com/in/roberto-mameli-7768427)
 [![Medium](https://img.shields.io/badge/Medium-%40mameli2002-000000?style=flat&logo=medium)](https://medium.com/@mameli2002)
-[![Academia](https://independent.academia.edu/RobertoMameli)]
-[![Unsplash](https://unsplash.com/@roberto_mameli)]
+[![Academia](https://img.shields.io/badge/Academia-RobertoMameli-41454A?style=flat)](https://independent.academia.edu/RobertoMameli)
+[![Unsplash](https://img.shields.io/badge/Unsplash-%40roberto__mameli-000000?style=flat&logo=unsplash)](https://unsplash.com/@roberto_mameli)
 
 
 Full personal page (interests, publications, links): **[roberto-mameli.github.io](https://roberto-mameli.github.io)**
